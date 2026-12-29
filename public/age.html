@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Verification</title>
+    <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Age Verification</h1>
+
+    <p class="subtitle">Please enter your date of birth to continue.</p>
+
+    <form action="/check-age" method="POST">
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p class="footer-text">
+        <a href="/">Back to Home</a>
+    </p>
+</div>
+
+</body>
+</html>
